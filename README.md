@@ -1,3 +1,13 @@
+# Ring-My-ROOM
+Switchbotリモートボタン向けのツールです。
+リモートボタンを押すとIFTTTを通して、Lambdaをキックします。
+
+##　デプロイ方法
+### 初回のみ
+cdk bootstrap -c phoneNumber=+81（自分の電話番号）
+### 2回目以降
+cdk deploy -c phoneNumber=+81（自分の電話番号）
+
 # Welcome to your CDK TypeScript project
 
 This is a blank project for CDK development with TypeScript.
